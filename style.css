@@ -1069,3 +1069,28 @@ img {
     cursor: default;
     opacity: 0.8;
 }
+
+/* MOBILE PROJECT CARD FIX */
+@media (max-width: 768px) {
+
+    .card-grid.three {
+        grid-template-columns: 1fr !important;
+        width: 100%;
+    }
+
+    .project-card {
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .project-card p {
+        overflow-wrap: break-word;
+    }
+
+    .project-card .tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+}
