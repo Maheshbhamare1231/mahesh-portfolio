@@ -534,9 +534,11 @@ body {
 }
 
 .project-card {
-  padding: 75px;
+  padding: 30px;
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  box-sizing: border-box;
 }
 
 .card-icon {
