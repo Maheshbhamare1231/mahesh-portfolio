@@ -221,7 +221,7 @@ if (contactForm) {
 
         // Check whether the email is still a placeholder
 
-        if (PORTFOLIO_EMAIL === "YOUR_EMAIL@gmail.com") {
+        if (PORTFOLIO_EMAIL === "maheshbhamare126@gmail.com") {
 
             formStatus.textContent =
                 "Please configure your email address in script.js first.";
